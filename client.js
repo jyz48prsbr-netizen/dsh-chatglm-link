@@ -245,7 +245,7 @@ window.__ModuleLoader__.load({
           // Resolve the label from the browser language directly, NOT from this
           // plugin's locale dictionary: other plugins call this function from
           // their own locale scope where t('panel') would be undefined.
-          label: () => (String(navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? '智谱清言' : 'ChatGLM'),
+          label: () => (String(navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'ChatGLM 网页版' : 'ChatGLM Web'),
           locale: NS,
         }, function PanelIcon({ size }) {
           return h(EntryIcon, { size })

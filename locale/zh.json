@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "智谱清言网页版入口",
+    "title": "ChatGLM 网页版入口",
     "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开新版智谱清言 AgentMore 网页版（chatglm.cn）。",
     "detail": "docs/DETAIL.md"
   }
