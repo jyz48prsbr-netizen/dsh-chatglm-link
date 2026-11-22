@@ -1,0 +1,3 @@
+- insert:
+    - id: chatglm-link
+      name: 'dsh-chatglm-link'

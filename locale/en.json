@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ChatGLM Web link",
+    "description": "Adds a left-sidebar entry that opens the new Zhipu ChatGLM (AgentMore) web app at chatglm.cn in DSH's in-app browser panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
